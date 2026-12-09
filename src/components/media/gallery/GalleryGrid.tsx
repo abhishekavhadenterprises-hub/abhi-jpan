@@ -9,12 +9,10 @@ import { useLaptopPacing } from "@/hooks/useLaptopPacing";
 
 const galleryItems = [
   { id: 1, category: "Manufacturing", title: "Automated Brazing Line", image: "/images/about-manufacturing.png" },
-  { id: 2, category: "Machinery", title: "Precision CNC Bender", image: "/images/custom-engineering.png" },
   { id: 3, category: "Products", title: "Copper Manifold Assembly", image: "/images/copper_component.png" },
   { id: 4, category: "Facilities", title: "Quality Control Lab", image: "/images/quality-hero.png" },
   { id: 5, category: "Manufacturing", title: "Hydro-Testing Station", image: "/images/steel_component.png" },
   { id: 6, category: "Products", title: "Automotive Fuel Lines", image: "/images/industry-auto.png" },
-  { id: 7, category: "Machinery", title: "Multi-Axis Bending", image: "/images/industry-hvac.png" },
   { id: 8, category: "Facilities", title: "Raw Material Storage", image: "/images/infrastructure.png" },
   { id: 9, category: "Manufacturing", title: "Tube Cutting Center", image: "/images/industrial_industry_bg.png" },
 ];

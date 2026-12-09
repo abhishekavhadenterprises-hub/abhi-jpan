@@ -50,7 +50,7 @@ const CALIBRATED_LAPTOP_ROUTES = [
   "/events",
   "/blog",
   "/gallery",
-  "/certifications",
+  "/innovations-technology",
   "/certificate",
   "/newsletter",
   // Careers

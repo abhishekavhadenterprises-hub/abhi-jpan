@@ -84,7 +84,7 @@ const MEDIA_ROUTES = [
   "/events",
   "/blog",
   "/gallery",
-  "/certifications",
+  "/innovations-technology",
   "/certificate",
   "/newsletter",
 ];
@@ -117,7 +117,7 @@ const MOBILE_MEDIA_ITEMS: MobileMenuLinkItem[] = [
   { href: "/events", label: "Events & Exhibitions", icon: Icon3DMediaEvents },
   { href: "/blog", label: "Industrial Blog", icon: Icon3DMediaBlog },
   { href: "/gallery", label: "Media Gallery", icon: Icon3DMediaGallery },
-  { href: "/certifications", label: "Certifications", icon: Icon3DWaxSeal },
+  { href: "/innovations-technology", label: "Innovations & Technology", icon: Icon3DWaxSeal },
 ];
 
 const MOBILE_INVESTOR_GROUPS: MobileInvestorGroup[] = [

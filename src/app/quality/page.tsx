@@ -1,6 +1,7 @@
 import { QualityHero } from "@/components/quality/QualityHero";
 import { QualityCommitment } from "@/components/quality/QualityCommitment";
 import { QualityCertifications } from "@/components/quality/QualityCertifications";
+import { CertificationsGrid } from "@/components/certifications/CertificationsGrid";
 import { QualityProcess } from "@/components/quality/QualityProcess";
 import { TestingFacilities } from "@/components/quality/TestingFacilities";
 import { QualityCompliance } from "@/components/quality/QualityCompliance";
@@ -18,6 +19,7 @@ export default function QualityPage() {
       <QualityHero />
       <QualityCommitment />
       <QualityCertifications />
+      <CertificationsGrid />
       <QualityProcess />
       <TestingFacilities />
       <QualityCompliance />

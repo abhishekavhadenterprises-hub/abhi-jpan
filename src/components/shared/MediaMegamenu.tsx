@@ -39,9 +39,9 @@ const mediaCards = [
     icon: Icon3DMediaGallery,
   },
   {
-    id: "certifications",
-    title: "Certifications",
-    href: "/certifications",
+    id: "innovations-technology",
+    title: "Innovations & Technology",
+    href: "/innovations-technology",
     icon: Icon3DWaxSeal,
   },
 ];

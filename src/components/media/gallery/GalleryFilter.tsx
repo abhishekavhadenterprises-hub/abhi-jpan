@@ -4,7 +4,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import { cn } from "@/lib/utils";
 
-const categories = ["All", "Manufacturing", "Machinery", "Products", "Facilities"];
+const categories = ["All", "Manufacturing", "Products", "Facilities"];
 
 interface GalleryFilterProps {
   activeCategory: string;
