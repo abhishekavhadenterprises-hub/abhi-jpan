@@ -20,7 +20,7 @@ export interface PolicyItem {
 export const policies: PolicyItem[] = [
   {
     id: 1,
-    title: "Code of Conduct for Board of Directors and Senior Management",
+    title: "Code of Conduct for the Board of Directors and Senior Management",
     category: "Governance",
     description: "Guidelines on professional integrity, ethical standards, fiduciary obligations, and compliance duties for Board members and Senior Executives.",
     lastUpdated: "May 2026",
@@ -29,30 +29,30 @@ export const policies: PolicyItem[] = [
   },
   {
     id: 2,
-    title: "Code of Practices and Procedures for Fair Disclosure of UPSI",
-    category: "Compliance",
-    description: "Policy and procedures ensuring prompt, uniform, and universal disclosure of Unpublished Price Sensitive Information (UPSI) and handling leak inquiries.",
+    title: "Terms & Conditions of Appointment of Independent Directors",
+    category: "Governance",
+    description: "Formal letter terms, fiduciary roles, statutory responsibilities, code of conduct compliance, and remuneration details for Independent Directors.",
     lastUpdated: "May 2026",
-    access: "Statutory",
-    link: "/documents/code-of-practices-and-procedures-for-fair-disclosure-and-inquiry-in-case-of-leak-or-suspected-leak-of-unpublished-price-sensitive-information-upsi.pdf"
+    access: "Public",
+    link: "/documents/terms-and-conditions-of-appointment-of-independent-directors.pdf"
   },
   {
     id: 3,
-    title: "Corporate Social Responsibility (CSR) Policy",
+    title: "Policy on Familiarization Programme for Independent Directors",
     category: "Governance",
-    description: "Strategic policy governing corporate social responsibility commitments, sustainable community initiatives, and CSR Committee responsibilities.",
+    description: "Structured orientation, factory visits, regulatory updates, and strategic briefings to keep Independent Directors fully abreast of operations.",
     lastUpdated: "May 2026",
     access: "Public",
-    link: "/documents/corporate-social-responsibility-policy.pdf"
+    link: "/documents/policy-on-familiarization-programme-for-independent-directors.pdf"
   },
   {
     id: 4,
-    title: "Dividend Distribution Policy",
+    title: "Policy on Diversity of the Board of Directors",
     category: "Governance",
-    description: "Framework laying down financial criteria, internal and external factors, retained earnings targets, and parameters for dividend distribution.",
+    description: "Commitment to broad diversity in skills, professional expertise, regional experience, industry perspectives, and gender representation across the Board.",
     lastUpdated: "May 2026",
-    access: "Statutory",
-    link: "/documents/dividend-distribution-policy.pdf"
+    access: "Public",
+    link: "/documents/policy-on-diversity-of-the-board-of-directors.pdf"
   },
   {
     id: 5,
@@ -65,6 +65,33 @@ export const policies: PolicyItem[] = [
   },
   {
     id: 6,
+    title: "Corporate Social Responsibility Policy",
+    category: "Governance",
+    description: "Strategic policy governing corporate social responsibility commitments, sustainable community initiatives, and CSR Committee responsibilities.",
+    lastUpdated: "May 2026",
+    access: "Public",
+    link: "/documents/corporate-social-responsibility-policy.pdf"
+  },
+  {
+    id: 7,
+    title: "Vigil Mechanism / Whistle Blower Policy",
+    category: "Compliance",
+    description: "Confidential whistleblowing mechanism allowing employees and stakeholders to report genuine concerns or unethical conduct with complete protection.",
+    lastUpdated: "May 2026",
+    access: "Statutory",
+    link: "/documents/vigil-mechanism-whistle-blower-policy.pdf"
+  },
+  {
+    id: 8,
+    title: "Policy on Related Party Transactions",
+    category: "Compliance",
+    description: "Procedures for identification, prior approval, omnibus limits, and disclosure of transactions with related parties on an arm's length basis.",
+    lastUpdated: "May 2026",
+    access: "Statutory",
+    link: "/documents/policy-on-related-party-transactions.pdf"
+  },
+  {
+    id: 9,
     title: "Policy for Determination of Materiality of Events or Information",
     category: "Compliance",
     description: "Criteria and thresholds for determining materiality of corporate events and regulatory reporting protocols to stock exchanges.",
@@ -73,7 +100,7 @@ export const policies: PolicyItem[] = [
     link: "/documents/policy-for-determination-of-materiality-of-events-or-information.pdf"
   },
   {
-    id: 7,
+    id: 10,
     title: "Policy for Determining Material Subsidiaries",
     category: "Governance",
     description: "Governance guidelines and investment/turnover thresholds for identifying, managing, and overseeing material subsidiary entities.",
@@ -82,35 +109,17 @@ export const policies: PolicyItem[] = [
     link: "/documents/policy-for-determining-material-subsidiaries.pdf"
   },
   {
-    id: 8,
-    title: "Policy for Evaluation of Performance of Board of Directors",
-    category: "Governance",
-    description: "Structured evaluation process assessing performance of the Board as a whole, its committees, individual Directors, and the Chairperson.",
-    lastUpdated: "May 2026",
-    access: "Statutory",
-    link: "/documents/policy-for-evaluation-of-the-performance-of-the-board-of-directors.pdf"
-  },
-  {
-    id: 9,
-    title: "Policy on Diversity of Board of Directors",
-    category: "Governance",
-    description: "Commitment to broad diversity in skills, professional expertise, regional experience, industry perspectives, and gender representation across the Board.",
-    lastUpdated: "May 2026",
-    access: "Public",
-    link: "/documents/policy-on-diversity-of-the-board-of-directors.pdf"
-  },
-  {
-    id: 10,
-    title: "Policy on Familiarisation Programme for Independent Directors",
-    category: "Governance",
-    description: "Structured orientation, factory visits, regulatory updates, and strategic briefings to keep Independent Directors fully abreast of operations.",
-    lastUpdated: "May 2026",
-    access: "Public",
-    link: "/documents/policy-on-familiarization-programme-for-independent-directors.pdf"
-  },
-  {
     id: 11,
-    title: "Policy on Identification of Group Companies, Material Creditors & Litigations",
+    title: "Succession Planning Policy for the Board of Directors and Senior Management",
+    category: "Governance",
+    description: "Strategic plan for timely identification, development, and seamless succession of leadership talent for the Board and Senior Management.",
+    lastUpdated: "May 2026",
+    access: "Internal",
+    link: "/documents/succession-planning-policy-for-the-board-of-directors-and-senior-management.pdf"
+  },
+  {
+    id: 12,
+    title: "Policy on Identification of Group Companies, Material Creditors and Material Litigations",
     category: "Compliance",
     description: "Standards and quantitative benchmarks for identifying group companies, material outstanding creditors, and reportable material litigations.",
     lastUpdated: "May 2026",
@@ -118,8 +127,8 @@ export const policies: PolicyItem[] = [
     link: "/documents/policy-on-identification-of-group-companies-material-creditors-and-material-litigations.pdf"
   },
   {
-    id: 12,
-    title: "Policy on Preservation and Archival of Documents",
+    id: 13,
+    title: "Policy on Preservation of Documents and Archival of Documents",
     category: "Compliance",
     description: "Statutory schedules and procedures for preservation, retention periods, and archival of electronic and physical corporate records.",
     lastUpdated: "May 2026",
@@ -127,22 +136,13 @@ export const policies: PolicyItem[] = [
     link: "/documents/policy-on-preservation-of-documents-and-archival-of-documents.pdf"
   },
   {
-    id: 13,
-    title: "Policy on Prevention of Sexual Harassment of Women at Workplace (POSH)",
-    category: "HR Policies",
-    description: "Zero-tolerance framework, redressal mechanisms, and Internal Complaints Committee (ICC) procedures ensuring a safe, respectful working environment.",
-    lastUpdated: "May 2026",
-    access: "Public",
-    link: "/documents/policy-on-prevention-of-sexual-harassment-of-women-at-workplace.pdf"
-  },
-  {
     id: 14,
-    title: "Policy on Related Party Transactions",
-    category: "Compliance",
-    description: "Procedures for identification, prior approval, omnibus limits, and disclosure of transactions with related parties on an arm's length basis.",
+    title: "Dividend Distribution Policy",
+    category: "Governance",
+    description: "Framework laying down financial criteria, internal and external factors, retained earnings targets, and parameters for dividend distribution.",
     lastUpdated: "May 2026",
     access: "Statutory",
-    link: "/documents/policy-on-related-party-transactions.pdf"
+    link: "/documents/dividend-distribution-policy.pdf"
   },
   {
     id: 15,
@@ -155,30 +155,39 @@ export const policies: PolicyItem[] = [
   },
   {
     id: 16,
-    title: "Succession Planning Policy for Board and Senior Management",
+    title: "Policy for Evaluation of the Performance of the Board of Directors",
     category: "Governance",
-    description: "Strategic plan for timely identification, development, and seamless succession of leadership talent for the Board and Senior Management.",
+    description: "Structured evaluation process assessing performance of the Board as a whole, its committees, individual Directors, and the Chairperson.",
     lastUpdated: "May 2026",
-    access: "Internal",
-    link: "/documents/succession-planning-policy-for-the-board-of-directors-and-senior-management.pdf"
+    access: "Statutory",
+    link: "/documents/policy-for-evaluation-of-the-performance-of-the-board-of-directors.pdf"
   },
   {
     id: 17,
-    title: "Terms and Conditions of Appointment of Independent Directors",
-    category: "Governance",
-    description: "Formal letter terms, fiduciary roles, statutory responsibilities, code of conduct compliance, and remuneration details for Independent Directors.",
+    title: "Code of Conduct for Prevention of Insider Trading and to Regulate, Monitor and Report Trading by Designated Persons and their Immediate Relatives for Compliance with the SEBI (Prohibition of Insider Trading) Regulations, 2015",
+    category: "Compliance",
+    description: "Regulatory code governing trading restrictions, pre-clearance, and reporting obligations for designated persons and their immediate relatives under SEBI (PIT) Regulations, 2015.",
     lastUpdated: "May 2026",
-    access: "Public",
-    link: "/documents/terms-and-conditions-of-appointment-of-independent-directors.pdf"
+    access: "Statutory",
+    link: ""
   },
   {
     id: 18,
-    title: "Vigil Mechanism / Whistle Blower Policy",
+    title: "Code of Practices and Procedures for Fair Disclosure and Inquiry in Case of Leak or Suspected Leak of Unpublished Price Sensitive Information (UPSI)",
     category: "Compliance",
-    description: "Confidential whistleblowing mechanism allowing employees and stakeholders to report genuine concerns or unethical conduct with complete protection.",
+    description: "Policy and procedures ensuring prompt, uniform, and universal disclosure of Unpublished Price Sensitive Information (UPSI) and handling leak inquiries.",
     lastUpdated: "May 2026",
     access: "Statutory",
-    link: "/documents/vigil-mechanism-whistle-blower-policy.pdf"
+    link: "/documents/code-of-practices-and-procedures-for-fair-disclosure-and-inquiry-in-case-of-leak-or-suspected-leak-of-unpublished-price-sensitive-information-upsi.pdf"
+  },
+  {
+    id: 19,
+    title: "Policy on Prevention of Sexual Harassment of Women at Workplace",
+    category: "HR Policies",
+    description: "Zero-tolerance framework, redressal mechanisms, and Internal Complaints Committee (ICC) procedures ensuring a safe, respectful working environment.",
+    lastUpdated: "May 2026",
+    access: "Public",
+    link: "/documents/policy-on-prevention-of-sexual-harassment-of-women-at-workplace.pdf"
   }
 ];
 

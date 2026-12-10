@@ -13,28 +13,32 @@ const certifications = [
     name: "ISO 9001:2015",
     desc: "The gold standard for Quality Management Systems across the globe.",
     icon: Shield,
-    tag: "QMS Standard"
+    tag: "QMS Standard",
+    inProcess: false,
   },
   {
     index: "02",
     name: "IATF 16949",
     desc: "Stringent quality requirements for the international automotive industry.",
     icon: FileCheck,
-    tag: "Automotive"
+    tag: "Automotive",
+    inProcess: true,
   },
   {
     index: "03",
     name: "ISO 14001",
     desc: "Recognized international standard for environmental management systems.",
     icon: Globe,
-    tag: "Environmental"
+    tag: "Environmental",
+    inProcess: false,
   },
   {
     index: "04",
     name: "MSME ZED Gold",
     desc: "Zero Defect Zero Effect certification for sustainable manufacturing.",
     icon: Award,
-    tag: "Zero Defect"
+    tag: "Zero Defect",
+    inProcess: false,
   }
 ];
 
@@ -104,12 +108,25 @@ function CertificationCard({ cert, itemVariants }: { cert: typeof certifications
 
       {/* Card Footer Marker */}
       <div className="pt-3.5 sm:pt-4 border-t border-[#7BA4D0]/20 dark:border-white/10 flex items-center justify-between text-xs font-semibold relative z-10">
-        <span className="uppercase tracking-wider text-[10px] sm:text-[11px] font-heading font-bold text-[#2E5E99] dark:text-[#7BA4D0] truncate">
-          Under Process
-        </span>
-        <div className="w-6 h-6 sm:w-7 sm:h-7 rounded-lg sm:rounded-xl bg-[#E7F0FA] dark:bg-white/10 flex items-center justify-center text-[#2E5E99] dark:text-[#7BA4D0] group-hover:bg-[#2E5E99] group-hover:text-white transition-colors shrink-0">
-          <Clock className="w-3.5 h-3.5 sm:w-4 sm:h-4" strokeWidth={1.75} />
-        </div>
+        {cert.inProcess ? (
+          <>
+            <span className="uppercase tracking-wider text-[10px] sm:text-[11px] font-heading font-bold text-[#2E5E99] dark:text-[#7BA4D0] truncate">
+              Under Process
+            </span>
+            <div className="w-6 h-6 sm:w-7 sm:h-7 rounded-lg sm:rounded-xl bg-[#E7F0FA] dark:bg-white/10 flex items-center justify-center text-[#2E5E99] dark:text-[#7BA4D0] group-hover:bg-[#2E5E99] group-hover:text-white transition-colors shrink-0">
+              <Clock className="w-3.5 h-3.5 sm:w-4 sm:h-4" strokeWidth={1.75} />
+            </div>
+          </>
+        ) : (
+          <>
+            <span className="uppercase tracking-wider text-[10px] sm:text-[11px] font-heading font-bold text-emerald-700 dark:text-emerald-400 truncate">
+              Certified
+            </span>
+            <div className="w-6 h-6 sm:w-7 sm:h-7 rounded-lg sm:rounded-xl bg-emerald-500/10 dark:bg-emerald-500/15 flex items-center justify-center text-emerald-600 dark:text-emerald-400 group-hover:bg-emerald-600 group-hover:text-white transition-colors shrink-0">
+              <CheckCircle2 className="w-3.5 h-3.5 sm:w-4 sm:h-4" strokeWidth={1.75} />
+            </div>
+          </>
+        )}
       </div>
     </motion.div>
   );

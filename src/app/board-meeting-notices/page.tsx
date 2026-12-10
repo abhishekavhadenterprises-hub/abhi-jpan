@@ -1,7 +1,8 @@
 "use client";
 
 import React from "react";
-import { GenericInvestorHero, GenericInvestorTable, GenericInvestorFilter } from "@/components/investors/shared/GenericInvestorComponents";
+import { GenericInvestorHero } from "@/components/investors/shared/GenericInvestorComponents";
+import { NoDocumentsCard } from "@/components/investors/shared/NoDocumentsCard";
 
 const data = [
   { id: 1, date: "2024-2025", particulars: "Notice of Board Meeting", link: "/sample-report.pdf" },
@@ -22,8 +23,7 @@ export default function BoardMeetingNoticesPage() {
         variant="left"
       />
       
-      <GenericInvestorFilter />
-      <GenericInvestorTable data={data} />
+      <NoDocumentsCard />
     </main>
   );
 }

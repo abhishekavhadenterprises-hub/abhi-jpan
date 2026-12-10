@@ -8,123 +8,37 @@ import { useSearchParams, useRouter, usePathname } from "next/navigation";
 import { useLaptopPacing } from "@/hooks/useLaptopPacing";
 
 export const disclosures: DisclosureItem[] = [
-  {
-    id: 2,
-    reg: "Regulation 46(2)",
-    title: "Memorandum of Association and Articles of Association",
-    date: "July 2026",
-    desc: "Constitutional charter, foundational objectives, legal framework, and internal governance regulations of J Pan Tubular Components Limited.",
-    status: "Verified",
-    link: "/documents/memorandum-of-association-and-articles-of-association.pdf"
-  },
-  {
-    id: 3,
-    reg: "Regulation 46(2)",
-    title: "Brief profile of board of directors including directorship and full-time positions in body corporates",
-    date: "July 2026",
-    desc: "Professional background, directorships, committee memberships, and full-time executive positions held by the Board of Directors.",
-    status: "Verified",
-    link: "/documents/brief-profile-of-board-of-directors-including-directorship-and-full-time-positions-in-body-corporates.pdf"
-  },
-  {
-    id: 4,
-    reg: "Regulation 46(2)",
-    title: "Terms and conditions of appointment of independent directors",
-    date: "June 2026",
-    desc: "Statutory terms, tenure expectations, fiduciary duties, code of conduct compliance, and remuneration framework for Independent Directors.",
-    status: "Verified",
-    link: "/documents/terms-and-conditions-of-appointment-of-independent-directors.pdf"
-  },
-  {
-    id: 5,
-    reg: "Regulation 46(2)",
-    title: "Composition of various committees of board of directors",
-    date: "July 2026",
-    desc: "Detailed charter, statutory membership composition, and committee leadership for Audit, NRC, Stakeholders, and CSR Committees.",
-    status: "Verified",
-    link: "/documents/composition-of-various-committees-of-board-of-directors.pdf"
-  },
-  {
-    id: 6,
-    reg: "Regulation 46(2)",
-    title: "Code of conduct of board of directors and senior management personnel",
-    date: "June 2026",
-    desc: "Mandatory corporate governance charter defining ethical leadership, professional integrity, and compliance standards for Directors and Senior Management.",
-    status: "Verified",
-    link: "/documents/code-of-conduct-of-board-of-directors-and-senior-management-personnel.pdf"
-  },
-  {
-    id: 7,
-    reg: "Regulation 46(2)",
-    title: "Details of establishment of vigil mechanism/ Whistle Blower policy",
-    date: "June 2026",
-    desc: "Confidential reporting framework enabling employees and stakeholders to report genuine concerns or unethical conduct with complete whistleblower protection.",
-    status: "Verified",
-    link: "/documents/details-of-establishment-of-vigil-mechanism-whistle-blower-policy.pdf"
-  },
-  {
-    id: 8,
-    reg: "Regulation 46(2)",
-    title: "Criteria of making payments to non-executive directors",
-    date: "June 2026",
-    desc: "Structured criteria, sitting fees, and statutory compensation parameters for Non-Executive and Independent Directors.",
-    status: "Verified",
-    link: "/documents/criteria-of-making-payments-to-non-executive-directors.pdf"
-  },
-  {
-    id: 9,
-    reg: "Regulation 46(2)",
-    title: "Policy on dealing with related party transactions",
-    date: "June 2026",
-    desc: "Protocols for identification, arm's length evaluation, omnibus committee approvals, and statutory reporting of related party transactions.",
-    status: "Verified",
-    link: "/documents/policy-on-dealing-with-related-party-transactions.pdf"
-  },
-  {
-    id: 10,
-    reg: "Regulation 46(2)",
-    title: "Policy for determining 'material' subsidiaries",
-    date: "June 2026",
-    desc: "Threshold criteria and governance guidelines for identifying and monitoring material subsidiary entities under SEBI (LODR) Regulations.",
-    status: "Verified",
-    link: "/documents/policy-for-determining-material-subsidiaries.pdf"
-  },
-  {
-    id: 11,
-    reg: "Regulation 46(2)",
-    title: "Details of familiarization programmes imparted to independent directors",
-    date: "June 2026",
-    desc: "Structured orientation, factory visits, regulatory updates, and strategic briefings conducted for Independent Directors.",
-    status: "Verified",
-    link: "/documents/details-of-familiarization-programmes-imparted-to-independent-directors.pdf"
-  },
-  {
-    id: 12,
-    reg: "Regulation 46(2)",
-    title: "Email address for grievance redressal and other relevant details",
-    date: "July 2026",
-    desc: "Official contact details and designated email channel for investor grievance redressal and shareholder communications.",
-    status: "Verified",
-    link: "/documents/email-address-for-grievance-redressal-and-other-relevant-details.pdf"
-  },
-  {
-    id: 24,
-    reg: "Regulation 30(4)",
-    title: "Materiality Policy as per Regulation 30(4)",
-    date: "June 2026",
-    desc: "Quantitative and qualitative criteria for determining the materiality of events or information for prompt disclosure to stock exchanges.",
-    status: "Verified",
-    link: "/documents/materiality-policy-as-per-regulation-30-4.pdf"
-  },
-  {
-    id: 28,
-    reg: "Regulation 43A(1)",
-    title: "Dividend distribution policy as per Regulation 43A(1)",
-    date: "June 2026",
-    desc: "Financial parameters, capital allocation guidelines, retained earnings criteria, and internal/external factors governing dividend distribution.",
-    status: "Verified",
-    link: "/documents/dividend-distribution-policy-as-per-regulation-43a-1.pdf"
-  }
+  { id: 1, reg: "Regulation 46(2)", title: "Details of its business", date: "July 2026", desc: "Overview of core business operations, manufacturing capabilities, product lines, and industry presence.", status: "Unavailable", link: "" },
+  { id: 2, reg: "Regulation 46(2)", title: "Memorandum of Association and Articles of Association", date: "July 2026", desc: "Constitutional charter, foundational objectives, legal framework, and internal governance regulations of J Pan Tubular Components Limited.", status: "Verified", link: "/documents/memorandum-of-association-and-articles-of-association.pdf" },
+  { id: 3, reg: "Regulation 46(2)", title: "Brief profile of board of directors including directorship and full-time positions in body corporates", date: "July 2026", desc: "Comprehensive executive profiles, industry expertise, committee memberships, and full-time directorships held by Board members.", status: "Verified", link: "/documents/brief-profile-of-board-of-directors-including-directorship-and-full-time-positions-in-body-corporates.pdf" },
+  { id: 4, reg: "Regulation 46(2)", title: "Terms and conditions of appointment of independent directors", date: "July 2026", desc: "Formal appointment letters, fiduciary responsibilities, tenure conditions, and statutory compliance expectations for Independent Directors.", status: "Verified", link: "/documents/terms-and-conditions-of-appointment-of-independent-directors.pdf" },
+  { id: 5, reg: "Regulation 46(2)", title: "Composition of various committees of board of directors", date: "July 2026", desc: "Current structure and membership of Audit, Nomination & Remuneration, Stakeholders Relationship, and CSR Committees.", status: "Verified", link: "/documents/composition-of-various-committees-of-board-of-directors.pdf" },
+  { id: 6, reg: "Regulation 46(2)", title: "Code of conduct of board of directors and senior management personnel", date: "July 2026", desc: "Ethical guidelines, professional integrity standards, and statutory governance duties for Board members and Senior Management.", status: "Verified", link: "/documents/code-of-conduct-of-board-of-directors-and-senior-management-personnel.pdf" },
+  { id: 7, reg: "Regulation 46(2)", title: "Details of establishment of vigil mechanism/ Whistle Blower policy", date: "July 2026", desc: "Confidential reporting channel and non-retaliation safeguards for employees and stakeholders to report unethical behavior.", status: "Verified", link: "/documents/details-of-establishment-of-vigil-mechanism-whistle-blower-policy.pdf" },
+  { id: 8, reg: "Regulation 46(2)", title: "Criteria of making payments to non-executive directors", date: "July 2026", desc: "Statutory framework detailing sitting fees, commission structures, and expense reimbursements for Non-Executive Directors.", status: "Verified", link: "/documents/criteria-of-making-payments-to-non-executive-directors.pdf" },
+  { id: 9, reg: "Regulation 46(2)", title: "Policy on dealing with related party transactions", date: "July 2026", desc: "Governance protocols, arms-length pricing principles, and Audit Committee approval thresholds for related party transactions.", status: "Verified", link: "/documents/policy-on-dealing-with-related-party-transactions.pdf" },
+  { id: 10, reg: "Regulation 46(2)", title: "Policy for determining 'material' subsidiaries", date: "July 2026", desc: "Quantitative thresholds and governance oversight guidelines for identifying and managing material subsidiary companies.", status: "Verified", link: "/documents/policy-for-determining-material-subsidiaries.pdf" },
+  { id: 11, reg: "Regulation 46(2)", title: "Details of familiarization programmes imparted to independent directors", date: "July 2026", desc: "Records of plant tours, business strategy briefings, and regulatory orientation sessions conducted for Independent Directors.", status: "Verified", link: "/documents/details-of-familiarization-programmes-imparted-to-independent-directors.pdf" },
+  { id: 12, reg: "Regulation 46(2)", title: "Email address for grievance redressal and other relevant details", date: "July 2026", desc: "Official designated email addresses, Compliance Officer contact details, and RTA details for investor grievance redressal.", status: "Verified", link: "/documents/email-address-for-grievance-redressal-and-other-relevant-details.pdf" },
+  { id: 13, reg: "Regulation 46(2)", title: "Contact information of the designated officials of the listed entity who are responsible for assisting and handling investor grievances", date: "July 2026", desc: "Designated officials and compliance contacts responsible for assisting and handling investor grievances.", status: "Unavailable", link: "" },
+  { id: 14, reg: "Regulation 46(2)", title: "Financial information", date: "July 2026", desc: "Quarterly and annual financial results, notices of board meetings, and audited financial statements.", status: "Unavailable", link: "" },
+  { id: 15, reg: "Regulation 46(2)", title: "Shareholding pattern", date: "July 2026", desc: "Quarterly shareholding pattern disclosures and promoter/public shareholding distributions.", status: "Unavailable", link: "" },
+  { id: 16, reg: "Regulation 46(2)", title: "Details of agreements entered into with the media companies and/or their associates", date: "July 2026", desc: "Disclosures regarding agreements entered into with media companies and/or their associates.", status: "Not Applicable", link: "" },
+  { id: 17, reg: "Regulation 46(2)", title: "Schedule of analysts or institutional investors meet", date: "July 2026", desc: "Schedule of upcoming analysts or institutional investors meetings and conferences.", status: "Unavailable", link: "" },
+  { id: 18, reg: "Regulation 46(2)", title: "Presentations prepared by the listed entity for analysts or institutional investors meet, post earnings or quarterly calls prior to beginning of such events", date: "July 2026", desc: "Investor presentations prepared for analysts or institutional investors meetings and post-earnings calls.", status: "Unavailable", link: "" },
+  { id: 19, reg: "Regulation 46(2)", title: "Audio recordings, video recordings, if any, and transcripts of post earnings or quarterly calls, by whatever name called, conducted physically or through digital means", date: "July 2026", desc: "Audio/video recordings and verbatim transcripts of post-earnings or quarterly conference calls.", status: "Unavailable", link: "" },
+  { id: 20, reg: "Regulation 46(2)", title: "New name and the old name of the listed entity", date: "July 2026", desc: "Disclosure of any change in name of the listed entity.", status: "Not Applicable", link: "" },
+  { id: 21, reg: "Regulation 47(1)", title: "Advertisements as per Regulation 47 (1)", date: "July 2026", desc: "Statutory newspaper advertisements and public notices published in accordance with Regulation 47(1).", status: "Unavailable", link: "" },
+  { id: 22, reg: "Regulation 46(2)", title: "Credit ratings or any revision in credit rating obtained", date: "July 2026", desc: "Credit ratings and any revisions obtained by the company from recognized credit rating agencies.", status: "Unavailable", link: "" },
+  { id: 23, reg: "Regulation 46(2)", title: "Separate audited financial statements of each subsidiary of the listed entity in respect of a relevant financial year", date: "July 2026", desc: "Separate audited financial statements of each subsidiary entity for the relevant financial year.", status: "Not Applicable", link: "" },
+  { id: 24, reg: "Regulation 46(2)", title: "Secretarial compliance report", date: "July 2026", desc: "Annual secretarial compliance report affirming adherence to applicable SEBI regulations and circulars.", status: "Unavailable", link: "" },
+  { id: 25, reg: "Regulation 30(4)", title: "Materiality Policy as per Regulation 30(4)", date: "July 2026", desc: "Quantitative and qualitative criteria for determining the materiality of events or information for prompt disclosure to stock exchanges.", status: "Verified", link: "/documents/materiality-policy-as-per-regulation-30-4.pdf" },
+  { id: 26, reg: "Regulation 30(5)", title: "Disclosure of contact details of key managerial personnel who are authorized for the purpose of determining materiality as required under Regulation 30(5)", date: "July 2026", desc: "Contact details of Key Managerial Personnel authorized to determine materiality of events under Regulation 30(5).", status: "Unavailable", link: "" },
+  { id: 27, reg: "Regulation 30(8)", title: "Disclosures under Regulation 30(8)", date: "July 2026", desc: "Material event and information disclosures hosted on the company website under Regulation 30(8).", status: "Unavailable", link: "" },
+  { id: 28, reg: "Regulation 32", title: "Statements of deviation(s) or variation(s) as specified in Regulation 32", date: "July 2026", desc: "Quarterly statements of deviation(s) or variation(s) in the utilization of issue proceeds under Regulation 32.", status: "Unavailable", link: "" },
+  { id: 29, reg: "Regulation 43A(1)", title: "Dividend distribution policy as per Regulation 43A(1)", date: "June 2026", desc: "Financial parameters, capital allocation guidelines, retained earnings criteria, and internal/external factors governing dividend distribution.", status: "Verified", link: "/documents/dividend-distribution-policy-as-per-regulation-43a-1.pdf" },
+  { id: 30, reg: "Section 92", title: "Annual return as provided under section 92 of the Companies Act, 2013", date: "July 2026", desc: "Annual return filed under Section 92 of the Companies Act, 2013.", status: "Unavailable", link: "" },
+  { id: 31, reg: "SEBI (SBEB) 2021", title: "Employee Benefit Scheme Documents framed in terms of the provisions of Securities and Exchange Board of India (Share Based Employee Benefits and Sweat Equity) Regulations, 2021", date: "July 2026", desc: "Employee benefit scheme documents framed under SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021.", status: "Not Applicable", link: "" }
 ];
 
 export function SEBIDisclosureListing() {

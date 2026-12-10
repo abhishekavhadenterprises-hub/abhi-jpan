@@ -48,9 +48,9 @@ const pillarBoxes: PillarBox[] = [
     items: [
       { id: "ann-rep", title: "Annual Reports", href: "/annual-reports", icon: Icon3DAnnualReport },
       { id: "ann-ret", title: "Annual Return", href: "/annual-return", icon: Icon3DDocument },
-      { id: "board-notices", title: "Notice of Board Meeting", href: "/board-meeting-notices", icon: Icon3DCalendar },
+      { id: "board-notices", title: "Notice Of Board Meeting", href: "/board-meeting-notices", icon: Icon3DCalendar },
       { id: "general-meeting", title: "General Meeting Notices", href: "/general-meeting", icon: Icon3DAssembly },
-      { id: "secretarial", title: "Secretarial Compliance", href: "/secretarial-compliance", icon: Icon3DWaxSeal },
+      { id: "secretarial", title: "Secretarial Compliance Report", href: "/secretarial-compliance", icon: Icon3DWaxSeal },
     ],
   },
   {
@@ -64,10 +64,10 @@ const pillarBoxes: PillarBox[] = [
       { id: "inv-pres", title: "Investor Presentation", href: "/investor-presentation", icon: Icon3DPresentation },
       { id: "call-audio", title: "Call Audio Recordings", href: "/call-audio-recordings", icon: Icon3DAudio },
       { id: "call-trans", title: "Call Transcripts", href: "/call-transcripts", icon: Icon3DDocument },
-      { id: "news-pub", title: "Newspaper Publications", href: "/newspaper-publication", icon: Icon3DNewspaper },
+      { id: "news-pub", title: "Newspaper Publication", href: "/newspaper-publication", icon: Icon3DNewspaper },
       { id: "shareholding", title: "Shareholding Pattern", href: "/shareholding-pattern", icon: Icon3DChart },
-      { id: "unclaimed", title: "Unclaimed & Unpaid", href: "/unclaimed-unpaid", icon: Icon3DOtherInfo },
-      { id: "deviations", title: "Statement of Deviations", href: "/statement-of-deviations", icon: Icon3DScales },
+      { id: "unclaimed", title: "Unclaimed And Unpaid Amounts", href: "/unclaimed-unpaid", icon: Icon3DOtherInfo },
+      { id: "deviations", title: "Statement Of Deviations Or Variations", href: "/statement-of-deviations", icon: Icon3DScales },
     ],
   },
   {
@@ -83,8 +83,8 @@ const pillarBoxes: PillarBox[] = [
     isExpandable: true,
     icon: Icon3DGovernance,
     items: [
-      { id: "policies", title: "Corporate Policies", href: "/policies", icon: Icon3DGovernance },
-      { id: "sebi-discl", title: "SEBI LODR Disclosures", href: "/sebi-disclosures", icon: Icon3DDocument },
+      { id: "policies", title: "Policies", href: "/policies", icon: Icon3DGovernance },
+      { id: "sebi-discl", title: "Disclosure Under Regulation 46 And 62 Of SEBI (LODR) Regulations, 2015", href: "/sebi-disclosures", icon: Icon3DDocument },
     ],
   },
   {
@@ -93,7 +93,7 @@ const pillarBoxes: PillarBox[] = [
     isExpandable: true,
     icon: Icon3DOtherInfo,
     items: [
-      { id: "material-docs", title: "Material Contracts", href: "/material-documents-contracts", icon: Icon3DOtherInfo },
+      { id: "material-docs", title: "Material Contracts And Documents", href: "/material-documents-contracts", icon: Icon3DOtherInfo },
       { id: "credit-rating", title: "Credit Rating", href: "/credit-rating", icon: Icon3DCreditScore },
       { id: "industry-report", title: "Industry Report", href: "/industry-report", icon: Icon3DNewspaper },
       { id: "material-creditors", title: "Material Creditors", href: "/material-creditors", icon: Icon3DScales },
@@ -166,11 +166,11 @@ export function InvestorMegamenu({
 
                 const CardWrapper: React.ElementType = box.directHref ? Link : "div";
                 const wrapperProps = box.directHref
-                  ? { href: box.directHref, onClick: onClose }
+                  ? { href: box.directHref }
                   : {
                     onClick: () => {
                       if (box.isExpandable) {
-                        setExpandedPillarId((prev) => (prev === box.id ? null : box.id));
+                        setExpandedPillarId(box.id);
                       }
                     },
                   };
@@ -252,7 +252,6 @@ export function InvestorMegamenu({
                         <Link
                           key={subItem.id}
                           href={subItem.href}
-                          onClick={onClose}
                           onMouseEnter={() => setHoveredSubCardId(subItem.id)}
                           onMouseLeave={() => setHoveredSubCardId(null)}
                           className={cn(

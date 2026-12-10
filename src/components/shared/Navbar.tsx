@@ -128,9 +128,9 @@ const MOBILE_INVESTOR_GROUPS: MobileInvestorGroup[] = [
     items: [
       { href: "/annual-reports", label: "Annual Reports", icon: Icon3DAnnualReport },
       { href: "/annual-return", label: "Annual Return", icon: Icon3DDocument },
-      { href: "/board-meeting-notices", label: "Notice of Board Meeting", icon: Icon3DCalendar },
+      { href: "/board-meeting-notices", label: "Notice Of Board Meeting", icon: Icon3DCalendar },
       { href: "/general-meeting", label: "General Meeting Notices", icon: Icon3DAssembly },
-      { href: "/secretarial-compliance", label: "Secretarial Compliance", icon: Icon3DWaxSeal },
+      { href: "/secretarial-compliance", label: "Secretarial Compliance Report", icon: Icon3DWaxSeal },
     ],
   },
   {
@@ -143,10 +143,10 @@ const MOBILE_INVESTOR_GROUPS: MobileInvestorGroup[] = [
       { href: "/investor-presentation", label: "Investor Presentation", icon: Icon3DPresentation },
       { href: "/call-audio-recordings", label: "Call Audio Recordings", icon: Icon3DAudio },
       { href: "/call-transcripts", label: "Call Transcripts", icon: Icon3DDocument },
-      { href: "/newspaper-publication", label: "Newspaper Publications", icon: Icon3DNewspaper },
+      { href: "/newspaper-publication", label: "Newspaper Publication", icon: Icon3DNewspaper },
       { href: "/shareholding-pattern", label: "Shareholding Pattern", icon: Icon3DChart },
-      { href: "/unclaimed-unpaid", label: "Unclaimed & Unpaid", icon: Icon3DOtherInfo },
-      { href: "/statement-of-deviations", label: "Statement of Deviations", icon: Icon3DScales },
+      { href: "/unclaimed-unpaid", label: "Unclaimed And Unpaid Amounts", icon: Icon3DOtherInfo },
+      { href: "/statement-of-deviations", label: "Statement Of Deviations Or Variations", icon: Icon3DScales },
     ],
   },
   {
@@ -160,8 +160,8 @@ const MOBILE_INVESTOR_GROUPS: MobileInvestorGroup[] = [
     title: "Corporate Governance",
     icon: Icon3DGovernance,
     items: [
-      { href: "/policies", label: "Corporate Policies", icon: Icon3DGovernance },
-      { href: "/sebi-disclosures", label: "SEBI LODR Disclosures", icon: Icon3DDocument },
+      { href: "/policies", label: "Policies", icon: Icon3DGovernance },
+      { href: "/sebi-disclosures", label: "Disclosure Under Regulation 46 And 62 Of SEBI (LODR) Regulations, 2015", icon: Icon3DDocument },
     ],
   },
   {
@@ -169,7 +169,7 @@ const MOBILE_INVESTOR_GROUPS: MobileInvestorGroup[] = [
     title: "Other Information",
     icon: Icon3DOtherInfo,
     items: [
-      { href: "/material-documents-contracts", label: "Material Contracts", icon: Icon3DOtherInfo },
+      { href: "/material-documents-contracts", label: "Material Contracts And Documents", icon: Icon3DOtherInfo },
       { href: "/credit-rating", label: "Credit Rating", icon: Icon3DCreditScore },
       { href: "/industry-report", label: "Industry Report", icon: Icon3DNewspaper },
       { href: "/material-creditors", label: "Material Creditors", icon: Icon3DScales },
@@ -255,12 +255,7 @@ export function Navbar() {
   };
 
   const handleMouseLeave = () => {
-    if (timeoutRef.current) {
-      clearTimeout(timeoutRef.current);
-    }
-    timeoutRef.current = setTimeout(() => {
-      setActiveDropdown(null);
-    }, 150);
+    // Keep megamenu open until the user toggles it
   };
 
   const closeDropdowns = () => {
@@ -283,7 +278,6 @@ export function Navbar() {
     setIsOpen(false);
     setMobileDropdown(null);
     setMobileInvestorGroup(null);
-    setActiveDropdown(null);
   }, [pathname]);
 
   // Lock background scroll & pause Lenis while mobile drawer is open so phone touch-scrolling works cleanly inside drawer

@@ -10,51 +10,21 @@ import { useLaptopPacing } from "@/hooks/useLaptopPacing";
 const materialDocs = [
   {
     id: 1,
-    title: "Joint Venture Agreement – Precision Parts Div.",
+    title: "OFFER AGREEMENT",
     type: "Agreement",
-    date: "Jan 10, 2025",
-    ref: "JP_JV_2025_01",
-    fiscal: "FY 2024-25"
+    date: "Statutory Filing",
+    ref: "JP_OFFER_AGR",
+    fiscal: "IPO",
+    link: ""
   },
   {
     id: 2,
-    title: "Raw Material Supply Contract – European Partners",
-    type: "Contract",
-    date: "Dec 15, 2024",
-    ref: "JP_CON_2024_12",
-    fiscal: "FY 2024-25"
-  },
-  {
-    id: 3,
-    title: "Lease Agreement – Unit 4 Expansion Site",
+    title: "REGISTRAR AGREEMENT",
     type: "Agreement",
-    date: "Oct 22, 2024",
-    ref: "JP_LSE_2024_10",
-    fiscal: "FY 2024-25"
-  },
-  {
-    id: 4,
-    title: "Technical Collaboration Agreement",
-    type: "Agreement",
-    date: "Aug 05, 2024",
-    ref: "JP_TEC_2024_08",
-    fiscal: "FY 2024-25"
-  },
-  {
-    id: 5,
-    title: "Material Loan Contract – Institutional Credit",
-    type: "Contract",
-    date: "May 12, 2024",
-    ref: "JP_CRD_2024_05",
-    fiscal: "FY 2024-25"
-  },
-  {
-    id: 6,
-    title: "Share Purchase Agreement – Q4 Transaction",
-    type: "Agreement",
-    date: "Feb 28, 2024",
-    ref: "JP_SPA_2024_02",
-    fiscal: "FY 2023-24"
+    date: "Statutory Filing",
+    ref: "JP_REG_AGR",
+    fiscal: "IPO",
+    link: ""
   }
 ];
 
@@ -111,7 +81,7 @@ function MaterialListingInner() {
 
   const isDefaultView = !query && sort === "desc";
   const flagshipDoc = isDefaultView && sortedDocs.length > 0 ? sortedDocs[0] : null;
-  const gridDocs = isDefaultView ? sortedDocs.slice(1) : sortedDocs;
+  const gridDocs = sortedDocs;
 
   return (
     <>
