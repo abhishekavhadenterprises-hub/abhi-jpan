@@ -45,7 +45,7 @@ function AnnualReportsGridInner() {
   const sort = searchParams.get("sort") || "desc";
   const query = (searchParams.get("q") || "").toLowerCase().trim();
   const selectedYear = searchParams.get("year") || "all";
-  const viewMode = searchParams.get("view") || "grid";
+  const viewMode = searchParams.get("view") || "ledger";
 
   const [activeModalReport, setActiveModalReport] = useState<(typeof reports)[0] | null>(null);
   const [isModalOpen, setIsModalOpen] = useState(false);

@@ -60,7 +60,7 @@ function SEBIDisclosureListingInner() {
 
   const sort = searchParams.get("sort") || "asc";
   const query = (searchParams.get("q") || "").toLowerCase().trim();
-  const viewMode = searchParams.get("view") || "grid";
+  const viewMode = searchParams.get("view") || "ledger";
 
   const handleView = (disclosure: DisclosureItem) => {
     setSelectedDisclosure(disclosure);

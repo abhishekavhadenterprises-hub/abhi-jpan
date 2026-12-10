@@ -211,7 +211,7 @@ function PoliciesListingInner() {
   const sort = searchParams.get("sort") || "asc";
   const query = (searchParams.get("q") || "").toLowerCase().trim();
   const categoryParam = (searchParams.get("category") || searchParams.get("cat") || "all").toLowerCase().trim();
-  const viewMode = searchParams.get("view") || "grid";
+  const viewMode = searchParams.get("view") || "ledger";
 
   const handleView = (policy: PolicyItem) => {
     setSelectedPolicy(policy);

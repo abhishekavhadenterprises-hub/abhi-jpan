@@ -27,9 +27,19 @@ function AnnualReportsFilterInner() {
 
   const sort = searchParams.get("sort") || "desc";
   const selectedYear = searchParams.get("year") || "all";
-  const viewMode = searchParams.get("view") || "grid";
+  const viewMode = searchParams.get("view") || "ledger";
   const initialQuery = searchParams.get("q") || "";
   const [searchQuery, setSearchQuery] = useState(initialQuery);
+
+  React.useEffect(() => {
+    if (searchParams.get("view")) {
+      const params = new URLSearchParams(searchParams.toString());
+      params.delete("view");
+      const qs = params.toString();
+      router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   React.useEffect(() => {
     const delayDebounceFn = setTimeout(() => {

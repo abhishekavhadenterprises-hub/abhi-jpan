@@ -47,7 +47,7 @@ function MaterialListingInner() {
 
   const sort = searchParams.get("sort") || "desc";
   const query = (searchParams.get("q") || "").toLowerCase().trim();
-  const viewMode = searchParams.get("view") || "grid";
+  const viewMode = searchParams.get("view") || "ledger";
 
   const handleView = (doc: typeof materialDocs[0]) => {
     setSelectedDoc(doc);

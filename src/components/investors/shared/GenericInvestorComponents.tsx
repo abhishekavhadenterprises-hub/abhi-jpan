@@ -283,9 +283,19 @@ function GenericInvestorFilterInner() {
   const searchParams = useSearchParams();
 
   const sort = searchParams.get("sort") || "desc";
-  const viewMode = searchParams.get("view") || "grid";
+  const viewMode = searchParams.get("view") || "ledger";
   const initialQuery = searchParams.get("q") || "";
   const [searchQuery, setSearchQuery] = React.useState(initialQuery);
+
+  React.useEffect(() => {
+    if (searchParams.get("view")) {
+      const params = new URLSearchParams(searchParams.toString());
+      params.delete("view");
+      const qs = params.toString();
+      router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   React.useEffect(() => {
     const delayDebounceFn = setTimeout(() => {
@@ -660,7 +670,7 @@ function GenericInvestorTableInner({ data }: GenericInvestorTableProps) {
 
   const sort = searchParams.get("sort") || "desc";
   const query = (searchParams.get("q") || "").toLowerCase().trim();
-  const viewMode = searchParams.get("view") || "grid";
+  const viewMode = searchParams.get("view") || "ledger";
 
   const [activeModalItem, setActiveModalItem] = useState<TableItem | null>(null);
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -1121,7 +1131,7 @@ function GenericInvestorListingInner({
 
   const sort = searchParams.get("sort") || "desc";
   const query = (searchParams.get("q") || "").toLowerCase().trim();
-  const viewMode = searchParams.get("view") || "grid";
+  const viewMode = searchParams.get("view") || "ledger";
 
   const [activeModalItem, setActiveModalItem] = useState<ListingItem | null>(null);
   const [isModalOpen, setIsModalOpen] = useState(false);

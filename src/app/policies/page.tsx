@@ -4,6 +4,7 @@ import { PoliciesHero } from "@/components/investors/policies/PoliciesHero";
 import { PoliciesIntro } from "@/components/investors/policies/PoliciesIntro";
 import { PoliciesFilter } from "@/components/investors/policies/PoliciesFilter";
 import { PoliciesListing } from "@/components/investors/policies/PoliciesListing";
+import { AnnualReportsFilter } from "@/components/investors/annual-reports/AnnualReportsFilter";
 import { PoliciesHighlights } from "@/components/investors/policies/PoliciesHighlights";
 import { PoliciesCTA } from "@/components/investors/policies/PoliciesCTA";
 
@@ -19,6 +20,7 @@ export default function PoliciesPage() {
       <PoliciesIntro />
       <PoliciesFilter />
       <PoliciesHighlights />
+      <AnnualReportsFilter />
       <PoliciesListing />
       <PoliciesCTA />
     </main>
