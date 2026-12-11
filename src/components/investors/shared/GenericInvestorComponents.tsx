@@ -460,6 +460,44 @@ export function GenericDocumentModal({
 
   if (!isOpen || !item) return null;
 
+  if (!item.link && !item.downloadUrl) {
+    return (
+      <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
+        <div
+          onClick={onClose}
+          className="absolute inset-0 bg-[#0D2440]/60 dark:bg-black/75 backdrop-blur-sm"
+        />
+        <div className="relative z-10 w-full max-w-md rounded-2xl sm:rounded-3xl border border-[#7BA4D0]/35 dark:border-[#2E5E99]/30 bg-gradient-to-br from-[#F4F8FD] via-[#EBF3FC] to-[#E1ECF8] dark:from-[#0D2440] dark:via-[#071529] dark:to-[#050505] p-6 sm:p-8 text-center shadow-2xl">
+          <button
+            onClick={onClose}
+            aria-label="Close modal"
+            className="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/80 dark:bg-white/10 hover:bg-white dark:hover:bg-white/20 flex items-center justify-center text-[#0D2440] dark:text-white transition-colors cursor-pointer"
+          >
+            <X className="w-4 h-4" />
+          </button>
+
+          <div className="mx-auto mb-5 w-14 h-14 rounded-2xl bg-[#0D2440] dark:bg-[#2E5E99] flex items-center justify-center text-white shadow-md shadow-[#0D2440]/15">
+            <FileText className="w-6 h-6" strokeWidth={1.75} />
+          </div>
+
+          <h3 className="text-lg sm:text-xl font-bold tracking-tight text-[#0D2440] dark:text-white mb-2">
+            Document Not Available
+          </h3>
+          <p className="text-xs sm:text-sm text-[#0D2440]/75 dark:text-silver/80 leading-relaxed mb-6">
+            {item.particulars || item.title || "Statutory Document"}
+          </p>
+
+          <button
+            onClick={onClose}
+            className="px-6 py-2.5 rounded-xl bg-[#0D2440] hover:bg-[#2E5E99] text-white text-xs sm:text-sm font-semibold transition-colors cursor-pointer"
+          >
+            Close
+          </button>
+        </div>
+      </div>
+    );
+  }
+
   const displayDate = item.period || item.date || "";
   const displayTitle = item.particulars || item.title || "Statutory Document";
   const downloadLink = item.downloadUrl || item.link || "/sample-report.pdf";
@@ -986,17 +1024,14 @@ function GenericInvestorTableInner({ data }: GenericInvestorTableProps) {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="rounded-2xl sm:rounded-3xl border border-[#7BA4D0]/25 bg-white dark:bg-[#0D2440]/40 overflow-hidden shadow-sm"
+            className="max-w-5xl mx-auto rounded-2xl sm:rounded-3xl border border-[#7BA4D0]/25 bg-white dark:bg-[#0D2440]/40 overflow-hidden shadow-sm"
           >
             <div className="w-full overflow-hidden">
               <table className="w-full text-left border-collapse table-fixed sm:table-auto">
                 <thead>
                   <tr className="border-b border-[#7BA4D0]/20 bg-[#F8FAFC] dark:bg-[#0D2440]/80 text-[10px] sm:text-[11px] font-heading font-bold text-[#0D2440]/70 dark:text-white/70 uppercase tracking-wider">
-                    <th className="py-3 sm:py-4 px-2.5 sm:px-6 w-[28%] sm:w-auto">Fiscal Date</th>
-                    <th className="py-3 sm:py-4 px-2 sm:px-6">Document Particulars</th>
-                    <th className="py-4 px-6 hidden sm:table-cell">Classification</th>
-                    <th className="py-4 px-6 hidden md:table-cell">Status</th>
-                    <th className="py-3 sm:py-4 px-2.5 sm:px-6 text-right w-[26%] sm:w-auto">Actions</th>
+                    <th className="py-3 sm:py-4 px-4 sm:px-6">Document Particulars</th>
+                    <th className="py-3 sm:py-4 px-4 sm:px-6 text-right w-[130px] sm:w-[160px]">Actions</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-[#7BA4D0]/15 text-xs text-[#0D2440] dark:text-white">
@@ -1005,11 +1040,7 @@ function GenericInvestorTableInner({ data }: GenericInvestorTableProps) {
                       key={item.id}
                       className="hover:bg-[#F1F6FB] dark:hover:bg-white/5 transition-colors group"
                     >
-                      <td className="py-3.5 sm:py-4 px-2.5 sm:px-6 font-heading font-black text-xs sm:text-sm text-[#2E5E99] dark:text-[#7BA4D0] tracking-tight sm:tracking-wide">
-                        {item.date}
-                      </td>
-
-                      <td className="py-3.5 sm:py-4 px-2 sm:px-6">
+                      <td className="py-3.5 sm:py-4 px-4 sm:px-6">
                         <div className="flex items-center gap-2 sm:gap-3">
                           <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-[#E7F0FA] dark:bg-white/10 flex items-center justify-center text-[#2E5E99] dark:text-[#7BA4D0] shrink-0">
                             {item.link.toLowerCase().includes(".mp4") ? (
@@ -1026,17 +1057,6 @@ function GenericInvestorTableInner({ data }: GenericInvestorTableProps) {
                               {item.link.toLowerCase().includes(".mp4") ? "Official · MP4 Video" : "Audited · Official PDF"}
                             </span>
                           </div>
-                        </div>
-                      </td>
-
-                      <td className="py-4 px-6 hidden sm:table-cell font-heading font-semibold text-xs text-[#0D2440]/70 dark:text-white/70">
-                        Statutory Filing
-                      </td>
-
-                      <td className="py-4 px-6 hidden md:table-cell">
-                        <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 font-heading text-[10px] font-bold uppercase tracking-wider">
-                          <CheckCircle2 className="w-3 h-3" />
-                          Audited
                         </div>
                       </td>
 
@@ -1444,7 +1464,7 @@ function GenericInvestorListingInner({
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="rounded-2xl sm:rounded-3xl border border-[#7BA4D0]/25 bg-white dark:bg-[#0D2440]/40 overflow-hidden shadow-sm"
+            className="max-w-5xl mx-auto rounded-2xl sm:rounded-3xl border border-[#7BA4D0]/25 bg-white dark:bg-[#0D2440]/40 overflow-hidden shadow-sm"
           >
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse">

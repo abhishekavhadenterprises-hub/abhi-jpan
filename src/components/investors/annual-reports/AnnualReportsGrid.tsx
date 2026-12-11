@@ -348,17 +348,14 @@ function AnnualReportsGridInner() {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="rounded-2xl sm:rounded-3xl border border-[#7BA4D0]/25 bg-white dark:bg-[#0D2440]/40 overflow-hidden shadow-sm"
+            className="max-w-5xl mx-auto rounded-2xl sm:rounded-3xl border border-[#7BA4D0]/25 bg-white dark:bg-[#0D2440]/40 overflow-hidden shadow-sm"
           >
             <div className="w-full overflow-hidden">
               <table className="w-full text-left border-collapse table-fixed sm:table-auto">
                 <thead>
                   <tr className="border-b border-[#7BA4D0]/20 bg-[#F8FAFC] dark:bg-[#0D2440]/80 text-[10px] sm:text-[11px] font-heading font-bold text-[#0D2440]/70 dark:text-white/70 uppercase tracking-wider">
-                    <th className="py-3 sm:py-4 px-2.5 sm:px-6 w-[28%] sm:w-auto">Fiscal Cycle</th>
-                    <th className="py-3 sm:py-4 px-2 sm:px-6">Document Particulars</th>
-                    <th className="py-4 px-6 hidden sm:table-cell">Classification</th>
-                    <th className="py-4 px-6 hidden md:table-cell">Status</th>
-                    <th className="py-3 sm:py-4 px-2.5 sm:px-6 text-right w-[26%] sm:w-auto">Filing Actions</th>
+                    <th className="py-3 sm:py-4 px-4 sm:px-6">Document Particulars</th>
+                    <th className="py-3 sm:py-4 px-4 sm:px-6 text-right w-[130px] sm:w-[160px]">Filing Actions</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-[#7BA4D0]/15 text-xs text-[#0D2440] dark:text-white">
@@ -367,13 +364,8 @@ function AnnualReportsGridInner() {
                       key={report.id}
                       className="hover:bg-[#F1F6FB] dark:hover:bg-white/5 transition-colors group"
                     >
-                      {/* Fiscal Cycle */}
-                      <td className="py-3.5 sm:py-4 px-2.5 sm:px-6 font-heading font-black text-xs sm:text-sm text-[#2E5E99] dark:text-[#7BA4D0] tracking-tight sm:tracking-wide">
-                        {report.date}
-                      </td>
-
                       {/* Particulars */}
-                      <td className="py-3.5 sm:py-4 px-2 sm:px-6">
+                      <td className="py-3.5 sm:py-4 px-4 sm:px-6">
                         <div className="flex items-center gap-2 sm:gap-3">
                           <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-[#E7F0FA] dark:bg-white/10 flex items-center justify-center text-[#2E5E99] dark:text-[#7BA4D0] shrink-0">
                             <FileText className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
@@ -386,19 +378,6 @@ function AnnualReportsGridInner() {
                               Audited · Official PDF
                             </span>
                           </div>
-                        </div>
-                      </td>
-
-                      {/* Classification */}
-                      <td className="py-4 px-6 hidden sm:table-cell font-heading font-semibold text-xs text-[#0D2440]/70 dark:text-white/70">
-                        Annual Report
-                      </td>
-
-                      {/* Status */}
-                      <td className="py-4 px-6 hidden md:table-cell">
-                        <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 font-heading text-[10px] font-bold uppercase tracking-wider">
-                          <CheckCircle2 className="w-3 h-3" />
-                          Audited
                         </div>
                       </td>
 

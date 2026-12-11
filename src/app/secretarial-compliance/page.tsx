@@ -1,11 +1,10 @@
 "use client";
 
 import React from "react";
-import { GenericInvestorHero } from "@/components/investors/shared/GenericInvestorComponents";
-import { NoDocumentsCard } from "@/components/investors/shared/NoDocumentsCard";
+import { GenericInvestorHero, GenericInvestorTable, GenericInvestorFilter } from "@/components/investors/shared/GenericInvestorComponents";
 
 const data = [
-  { id: 1, date: "2025-2026", particulars: "J Pan Tubular Components Limited - Secretarial Compliance Report", link: "/sample-report.pdf" },
+  { id: 1, date: "2025-2026", particulars: "J Pan Tubular Components Limited - Secretarial Compliance Report", link: "" },
 ];
 
 export default function SecretarialCompliancePage() {
@@ -18,7 +17,8 @@ export default function SecretarialCompliancePage() {
         variant="left"
       />
       
-      <NoDocumentsCard />
+      <GenericInvestorFilter />
+      <GenericInvestorTable data={data} />
     </main>
   );
 }

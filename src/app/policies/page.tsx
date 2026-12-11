@@ -2,10 +2,8 @@ import React from "react";
 import { Metadata } from "next";
 import { PoliciesHero } from "@/components/investors/policies/PoliciesHero";
 import { PoliciesIntro } from "@/components/investors/policies/PoliciesIntro";
-import { PoliciesFilter } from "@/components/investors/policies/PoliciesFilter";
 import { PoliciesListing } from "@/components/investors/policies/PoliciesListing";
-import { AnnualReportsFilter } from "@/components/investors/annual-reports/AnnualReportsFilter";
-import { PoliciesHighlights } from "@/components/investors/policies/PoliciesHighlights";
+import { GenericInvestorFilter } from "@/components/investors/shared/GenericInvestorComponents";
 import { PoliciesCTA } from "@/components/investors/policies/PoliciesCTA";
 
 export const metadata: Metadata = {
@@ -18,13 +16,9 @@ export default function PoliciesPage() {
     <main className="overflow-hidden bg-white dark:bg-black">
       <PoliciesHero />
       <PoliciesIntro />
-      <PoliciesFilter />
-      <PoliciesHighlights />
-      <AnnualReportsFilter />
+      <GenericInvestorFilter />
       <PoliciesListing />
       <PoliciesCTA />
     </main>
   );
 }
-
-

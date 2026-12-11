@@ -488,17 +488,14 @@ function PoliciesListingInner() {
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
-              className="rounded-2xl sm:rounded-3xl border border-[#7BA4D0]/25 bg-white dark:bg-[#0D2440]/40 overflow-hidden shadow-sm"
+              className="max-w-5xl mx-auto rounded-2xl sm:rounded-3xl border border-[#7BA4D0]/25 bg-white dark:bg-[#0D2440]/40 overflow-hidden shadow-sm"
             >
               <div className="overflow-x-auto">
                 <table className="w-full text-left border-collapse">
                   <thead>
                     <tr className="border-b border-[#7BA4D0]/20 bg-[#F8FAFC] dark:bg-[#0D2440]/80 text-[11px] font-heading font-bold text-[#0D2440]/70 dark:text-white/70 uppercase tracking-wider">
                       <th className="py-4 px-6">Directive Name</th>
-                      <th className="py-4 px-6">Category</th>
-                      <th className="py-4 px-6 hidden sm:table-cell">Last Updated</th>
-                      <th className="py-4 px-6 hidden md:table-cell">Access Level</th>
-                      <th className="py-4 px-6 text-right">Actions</th>
+                      <th className="py-4 px-6 text-right w-[160px]">Actions</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-[#7BA4D0]/15 text-xs text-[#0D2440] dark:text-white">
@@ -520,20 +517,6 @@ function PoliciesListingInner() {
                                 {item.lastUpdated} · {item.access}
                               </span>
                             </div>
-                          </div>
-                        </td>
-
-                        <td className="py-4 px-6 font-heading font-black text-sm text-[#2E5E99] dark:text-[#7BA4D0] tracking-wide">
-                          {item.category}
-                        </td>
-
-                        <td className="py-4 px-6 hidden sm:table-cell font-heading font-semibold text-xs text-[#0D2440]/70 dark:text-white/70">
-                          {item.lastUpdated}
-                        </td>
-
-                        <td className="py-4 px-6 hidden md:table-cell">
-                          <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 font-heading text-[10px] font-bold uppercase tracking-wider">
-                            {item.access}
                           </div>
                         </td>
 
