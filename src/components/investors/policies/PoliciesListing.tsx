@@ -169,7 +169,7 @@ export const policies: PolicyItem[] = [
     description: "Regulatory code governing trading restrictions, pre-clearance, and reporting obligations for designated persons and their immediate relatives under SEBI (PIT) Regulations, 2015.",
     lastUpdated: "May 2026",
     access: "Statutory",
-    link: ""
+    link: "/documents/code-of-conduct-for-prevention-of-insider-trading.pdf"
   },
   {
     id: 18,
