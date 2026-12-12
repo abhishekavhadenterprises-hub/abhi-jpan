@@ -33,12 +33,6 @@ const mediaCards = [
     icon: Icon3DMediaBlog,
   },
   {
-    id: "gallery",
-    title: "Media Gallery",
-    href: "/gallery",
-    icon: Icon3DMediaGallery,
-  },
-  {
     id: "innovations-technology",
     title: "Innovations & Technology",
     href: "/innovations-technology",
@@ -68,7 +62,7 @@ export function MediaMegamenu({
         <div
           onMouseEnter={onMouseEnter}
           onMouseLeave={onMouseLeave}
-          className="absolute top-full left-1/2 -translate-x-1/2 pt-3 w-full max-w-4xl xl:max-w-5xl px-4 z-[90] pointer-events-auto"
+          className="absolute top-full left-1/2 lg:left-[60%] -translate-x-1/2 pt-3 w-full max-w-3xl px-4 z-[90] pointer-events-auto"
         >
           {/* Master Clean Floating Box Container */}
           <motion.div
@@ -79,7 +73,7 @@ export function MediaMegamenu({
             className="w-full rounded-[28px] sm:rounded-[32px] bg-white/95 dark:bg-[#0c1527]/95 backdrop-blur-2xl border border-slate-200/90 dark:border-white/10 shadow-[0_20px_60px_rgba(13,36,64,0.12)] dark:shadow-[0_25px_80px_rgba(0,0,0,0.8)] p-6 sm:p-7 overflow-hidden transform-gpu"
           >
             {/* Prominent Premium 3D Media Cards */}
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5 sm:gap-4 items-stretch">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3.5 sm:gap-4 items-stretch">
               {mediaCards.map((media) => {
                 const IconComponent = media.icon;
                 const isHovered = hoveredCardId === media.id;
