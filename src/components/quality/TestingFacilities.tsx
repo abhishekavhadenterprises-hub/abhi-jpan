@@ -10,12 +10,12 @@ import { useLaptopPacing } from "@/hooks/useLaptopPacing";
 
 const facilities = [
   {
-    name: "Spectrometry Lab",
+    name: "Standard Room",
     desc: "Chemical analysis for raw material grade verification and alloy consistency.",
     icon: Microscope
   },
   {
-    name: "Hydro-Testing Rig",
+    name: "Helium Testing Rig",
     desc: "Simulating extreme pressure environments to ensure zero leakage in assemblies.",
     icon: Zap
   },
@@ -146,7 +146,7 @@ export function TestingFacilities() {
                 className="relative w-full h-full"
               >
                 <Image
-                  src="/images/about-manufacturing.png" 
+                  src="/images/quality/testing-lab-real.jpg" 
                   alt="Industrial Quality Testing Lab"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
