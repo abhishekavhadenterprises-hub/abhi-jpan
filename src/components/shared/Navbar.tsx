@@ -255,7 +255,12 @@ export function Navbar() {
   };
 
   const handleMouseLeave = () => {
-    // Keep megamenu open until the user toggles it
+    if (timeoutRef.current) {
+      clearTimeout(timeoutRef.current);
+    }
+    timeoutRef.current = setTimeout(() => {
+      setActiveDropdown(null);
+    }, 150);
   };
 
   const closeDropdowns = () => {
@@ -278,6 +283,7 @@ export function Navbar() {
     setIsOpen(false);
     setMobileDropdown(null);
     setMobileInvestorGroup(null);
+    setActiveDropdown(null);
   }, [pathname]);
 
   // Lock background scroll & pause Lenis while mobile drawer is open so phone touch-scrolling works cleanly inside drawer
@@ -424,8 +430,9 @@ export function Navbar() {
                   >
                     {isActive && (
                       <motion.span
-                        layoutId="navbar-active-highlight"
-                        transition={{ type: "spring", stiffness: 380, damping: 32 }}
+                        initial={{ opacity: 0, scale: 0.88 }}
+                        animate={{ opacity: 1, scale: 1 }}
+                        transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
                         className="absolute inset-0 rounded-xl bg-[#EFF6FF] dark:bg-[#2563EB]/20 -z-10 pointer-events-none"
                       />
                     )}
@@ -453,8 +460,9 @@ export function Navbar() {
                   >
                     {isActive && (
                       <motion.span
-                        layoutId="navbar-active-highlight"
-                        transition={{ type: "spring", stiffness: 380, damping: 32 }}
+                        initial={{ opacity: 0, scale: 0.88 }}
+                        animate={{ opacity: 1, scale: 1 }}
+                        transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
                         className="absolute inset-0 rounded-xl bg-[#EFF6FF] dark:bg-[#2563EB]/20 -z-10 pointer-events-none"
                       />
                     )}

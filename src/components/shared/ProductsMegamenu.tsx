@@ -99,6 +99,7 @@ export function ProductsMegamenu({
                   <Link
                     key={product.id}
                     href={product.href}
+                    onClick={onClose}
                     onMouseEnter={() => setHoveredCardId(product.id)}
                     onMouseLeave={() => setHoveredCardId(null)}
                     className={cn(

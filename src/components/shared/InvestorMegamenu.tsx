@@ -166,11 +166,11 @@ export function InvestorMegamenu({
 
                 const CardWrapper: React.ElementType = box.directHref ? Link : "div";
                 const wrapperProps = box.directHref
-                  ? { href: box.directHref }
+                  ? { href: box.directHref, onClick: onClose }
                   : {
                     onClick: () => {
                       if (box.isExpandable) {
-                        setExpandedPillarId(box.id);
+                        setExpandedPillarId((prev) => (prev === box.id ? null : box.id));
                       }
                     },
                   };
@@ -182,7 +182,7 @@ export function InvestorMegamenu({
                     onMouseEnter={() => {
                       setHoveredPillarId(box.id);
                       if (box.isExpandable) {
-                        setExpandedPillarId(box.id);
+                        setExpandedPillarId((prev) => (prev === box.id ? null : box.id));
                       } else {
                         setExpandedPillarId(null);
                       }
@@ -252,6 +252,7 @@ export function InvestorMegamenu({
                         <Link
                           key={subItem.id}
                           href={subItem.href}
+                          onClick={onClose}
                           onMouseEnter={() => setHoveredSubCardId(subItem.id)}
                           onMouseLeave={() => setHoveredSubCardId(null)}
                           className={cn(

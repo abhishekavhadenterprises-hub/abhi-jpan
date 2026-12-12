@@ -89,6 +89,7 @@ export function MediaMegamenu({
                   <Link
                     key={media.id}
                     href={media.href}
+                    onClick={onClose}
                     onMouseEnter={() => setHoveredCardId(media.id)}
                     onMouseLeave={() => setHoveredCardId(null)}
                     className={cn(
