@@ -354,6 +354,7 @@ function AnnualReportsGridInner() {
               <table className="w-full text-left border-collapse table-fixed sm:table-auto">
                 <thead>
                   <tr className="border-b border-[#7BA4D0]/20 bg-[#F8FAFC] dark:bg-[#0D2440]/80 text-[10px] sm:text-[11px] font-heading font-bold text-[#0D2440]/70 dark:text-white/70 uppercase tracking-wider">
+                    <th className="py-3 sm:py-4 px-4 sm:px-6 w-[140px] sm:w-[170px]">Financial Year</th>
                     <th className="py-3 sm:py-4 px-4 sm:px-6">Document Particulars</th>
                     <th className="py-3 sm:py-4 px-4 sm:px-6 text-right w-[130px] sm:w-[160px]">Filing Actions</th>
                   </tr>
@@ -364,6 +365,11 @@ function AnnualReportsGridInner() {
                       key={report.id}
                       className="hover:bg-[#F1F6FB] dark:hover:bg-white/5 transition-colors group"
                     >
+                      {/* Financial Year */}
+                      <td className="py-3.5 sm:py-4 px-4 sm:px-6 font-heading font-black text-xs sm:text-sm text-[#2E5E99] dark:text-[#7BA4D0] tracking-tight sm:tracking-wide whitespace-nowrap">
+                        {report.date}
+                      </td>
+
                       {/* Particulars */}
                       <td className="py-3.5 sm:py-4 px-4 sm:px-6">
                         <div className="flex items-center gap-2 sm:gap-3">
