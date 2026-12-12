@@ -181,6 +181,66 @@ const eventsData = [
       "/Event images/HOLI - 2026/WhatsApp Image 2026-03-05 at 9.21.06 AM.jpeg",
       "/Event images/HOLI - 2026/WhatsApp Image 2026-03-05 at 9.21.07 AM.jpeg"
     ]
+  },
+  {
+    "id": 9,
+    "title": "Vishwakarma Pooja",
+    "thumbnail": "/images/events/vishwakarma-pooja/1789624844098.jpeg",
+    "images": [
+      "/images/events/vishwakarma-pooja/1789624844098.jpeg",
+      "/images/events/vishwakarma-pooja/1789624844140.jpeg",
+      "/images/events/vishwakarma-pooja/1789624844274.jpeg",
+      "/images/events/vishwakarma-pooja/1789624844433.jpeg",
+      "/images/events/vishwakarma-pooja/1789624844592.jpeg",
+      "/images/events/vishwakarma-pooja/1789624844617.jpeg"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Independence Day - 2026",
+    "thumbnail": "/images/events/independence-day-2026/1769408437447.jpeg",
+    "images": [
+      "/images/events/independence-day-2026/1769408437447.jpeg",
+      "/images/events/independence-day-2026/1769408437524.jpeg",
+      "/images/events/independence-day-2026/1769408438633.jpeg",
+      "/images/events/independence-day-2026/1786940327546.jpeg",
+      "/images/events/independence-day-2026/1786940328238.jpeg"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Diwali - 2026",
+    "thumbnail": "/images/events/diwali-2026/WhatsApp Image 2026-12-12 at 10.09.43 (1).jpeg",
+    "images": [
+      "/images/events/diwali-2026/WhatsApp Image 2026-12-12 at 10.09.43 (1).jpeg",
+      "/images/events/diwali-2026/WhatsApp Image 2026-12-12 at 10.09.43.jpeg",
+      "/images/events/diwali-2026/WhatsApp Image 2026-12-12 at 10.09.44 (1).jpeg",
+      "/images/events/diwali-2026/WhatsApp Image 2026-12-12 at 10.09.44.jpeg",
+      "/images/events/diwali-2026/WhatsApp Image 2026-12-12 at 10.09.45 (1).jpeg",
+      "/images/events/diwali-2026/WhatsApp Image 2026-12-12 at 10.09.45 (2).jpeg",
+      "/images/events/diwali-2026/WhatsApp Image 2026-12-12 at 10.09.45 (3).jpeg",
+      "/images/events/diwali-2026/WhatsApp Image 2026-12-12 at 10.09.45.jpeg",
+      "/images/events/diwali-2026/WhatsApp Image 2026-12-12 at 10.09.46 (1).jpeg",
+      "/images/events/diwali-2026/WhatsApp Image 2026-12-12 at 10.09.46 (2).jpeg",
+      "/images/events/diwali-2026/WhatsApp Image 2026-12-12 at 10.09.46.jpeg",
+      "/images/events/diwali-2026/WhatsApp Image 2026-12-12 at 10.09.47.jpeg"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Corporate Social Responsibility",
+    "thumbnail": "/images/events/csr/WhatsApp Image 2026-08-03 at 12.06.00 (1).jpeg",
+    "images": [
+      "/images/events/csr/WhatsApp Image 2026-08-03 at 12.06.00 (1).jpeg",
+      "/images/events/csr/WhatsApp Image 2026-08-03 at 12.06.00.jpeg",
+      "/images/events/csr/WhatsApp Image 2026-08-03 at 12.06.01 (1).jpeg",
+      "/images/events/csr/WhatsApp Image 2026-08-03 at 12.06.01.jpeg",
+      "/images/events/csr/WhatsApp Image 2026-08-03 at 12.06.02 (1).jpeg",
+      "/images/events/csr/WhatsApp Image 2026-08-03 at 12.06.02.jpeg",
+      "/images/events/csr/WhatsApp Image 2026-12-04 at 9.45.46 PM.jpeg",
+      "/images/events/csr/WhatsApp Image 2026-12-04 at 9.45.47 PM (1).jpeg",
+      "/images/events/csr/WhatsApp Image 2026-12-04 at 9.45.47 PM.jpeg"
+    ]
   }
 ];
 

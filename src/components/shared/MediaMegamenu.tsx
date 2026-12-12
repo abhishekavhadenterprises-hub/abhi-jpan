@@ -22,7 +22,7 @@ const mediaCards = [
   },
   {
     id: "events",
-    title: "News",
+    title: "Events & Exhibitions",
     href: "/events",
     icon: Icon3DMediaEvents,
   },

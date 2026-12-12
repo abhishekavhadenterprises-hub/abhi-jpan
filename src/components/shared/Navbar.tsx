@@ -114,7 +114,7 @@ const MOBILE_PRODUCTS_ITEMS: MobileMenuLinkItem[] = [
 
 const MOBILE_MEDIA_ITEMS: MobileMenuLinkItem[] = [
   { href: "/press-releases", label: "Press Releases", icon: Icon3DMediaPress },
-  { href: "/events", label: "News", icon: Icon3DMediaEvents },
+  { href: "/events", label: "Events & Exhibitions", icon: Icon3DMediaEvents },
   { href: "/blog", label: "Industrial Blog", icon: Icon3DMediaBlog },
   { href: "/gallery", label: "Media Gallery", icon: Icon3DMediaGallery },
   { href: "/innovations-technology", label: "Innovations & Technology", icon: Icon3DWaxSeal },

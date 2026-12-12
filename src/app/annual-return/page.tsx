@@ -1,7 +1,8 @@
 "use client";
 
 import React from "react";
-import { GenericInvestorHero, GenericInvestorTable, GenericInvestorFilter } from "@/components/investors/shared/GenericInvestorComponents";
+import { GenericInvestorHero, GenericInvestorTable } from "@/components/investors/shared/GenericInvestorComponents";
+import { AnnualReportsFilter } from "@/components/investors/annual-reports/AnnualReportsFilter";
 
 const data = [
   { id: 1, date: "2025-2026", particulars: "J Pan Tubular Components Limited - Annual Return", link: "/documents/annual-return-2025-26.pdf" },
@@ -19,7 +20,9 @@ export default function AnnualReturnPage() {
         variant="left"
       />
       
-      <GenericInvestorFilter />
+      <React.Suspense fallback={<div className="py-12 text-center text-charcoal/50">Loading filter...</div>}>
+        <AnnualReportsFilter />
+      </React.Suspense>
       <GenericInvestorTable data={data} />
     </main>
   );
